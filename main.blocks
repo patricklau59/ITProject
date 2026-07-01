@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="t)8mrxT8d8/-F:eOX-fu" x="168" y="-51"></block><block type="pxt-on-start" id="p!=E?3%F`ID^*5{qB2)6" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id=")tgRB9w,4)LZR0.-OgkZ"><field name="LEDS">`
+        . . . . . 
+        . # # . . 
+        # # # # # 
+        . # # . . 
+        . . . . .
+        `</field><next><block type="device_print_message" id="T-rdAJ=;,7a*91nW+W8k"><value name="text"><shadow type="text" id="Q/Vl~:]Ts@z[ujD.*VMt"><field name="TEXT">智能魚缸管理系統</field></shadow></value></block></next></block></statement></block></xml>
